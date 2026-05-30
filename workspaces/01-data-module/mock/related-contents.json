@@ -1,0 +1,31 @@
+[
+  { "id": "mock-1-restaurant-1", "festivalId": "mock-1", "category": "restaurant", "title": "광안리 회센터", "description": "부모님 선호도가 높은 해산물 식사 코스", "areaLabel": "광안리", "priceLabel": "1인 25,000원대", "imageUrl": null, "tags": ["해산물", "가족식사"] },
+  { "id": "mock-1-attraction-1", "festivalId": "mock-1", "category": "attraction", "title": "광안대교 야경", "description": "축제 후 짧게 걷기 좋은 야경 포인트", "areaLabel": "수영구", "priceLabel": "무료", "imageUrl": null, "tags": ["야경", "산책"] },
+  { "id": "mock-1-experience-1", "festivalId": "mock-1", "category": "experience", "title": "해변 포토 산책", "description": "이동 부담이 적은 가족 사진 코스", "areaLabel": "광안리 해변", "priceLabel": "무료", "imageUrl": null, "tags": ["사진", "저강도"] },
+  { "id": "mock-1-stay-1", "festivalId": "mock-1", "category": "stay", "title": "광안리 오션뷰 호텔", "description": "해변 접근성이 좋은 숙박 후보", "areaLabel": "광안리", "priceLabel": "1박 120,000원대", "imageUrl": null, "tags": ["오션뷰", "접근성"] },
+
+  { "id": "mock-2-restaurant-1", "festivalId": "mock-2", "category": "restaurant", "title": "민락동 조개구이", "description": "불꽃 관람 전후 방문하기 좋은 식사 후보", "areaLabel": "민락동", "priceLabel": "1인 30,000원대", "imageUrl": null, "tags": ["조개구이", "저녁"] },
+  { "id": "mock-2-attraction-1", "festivalId": "mock-2", "category": "attraction", "title": "민락수변공원", "description": "관람 전 대기와 산책을 겸할 수 있는 장소", "areaLabel": "수영구", "priceLabel": "무료", "imageUrl": null, "tags": ["공원", "야경"] },
+  { "id": "mock-2-experience-1", "festivalId": "mock-2", "category": "experience", "title": "불꽃 관람 자리 잡기", "description": "부모님 동선을 고려한 이른 도착형 일정", "areaLabel": "광안리", "priceLabel": "무료", "imageUrl": null, "tags": ["관람", "동선"] },
+  { "id": "mock-2-stay-1", "festivalId": "mock-2", "category": "stay", "title": "수영역 인근 비즈니스 호텔", "description": "행사장 혼잡을 피해 이동하기 쉬운 숙소", "areaLabel": "수영역", "priceLabel": "1박 90,000원대", "imageUrl": null, "tags": ["대중교통", "실속"] },
+
+  { "id": "mock-3-restaurant-1", "festivalId": "mock-3", "category": "restaurant", "title": "자갈치 생선구이 골목", "description": "부모님 입맛에 맞는 든든한 점심 코스", "areaLabel": "자갈치", "priceLabel": "1인 15,000원대", "imageUrl": null, "tags": ["생선구이", "시장"] },
+  { "id": "mock-3-attraction-1", "festivalId": "mock-3", "category": "attraction", "title": "영도대교", "description": "시장 구경 후 짧게 둘러보기 좋은 항구 풍경", "areaLabel": "중구", "priceLabel": "무료", "imageUrl": null, "tags": ["항구", "산책"] },
+  { "id": "mock-3-experience-1", "festivalId": "mock-3", "category": "experience", "title": "시장 먹거리 투어", "description": "소량씩 나눠 먹으며 이동하는 가족형 체험", "areaLabel": "남포동", "priceLabel": "개별 결제", "imageUrl": null, "tags": ["먹거리", "전통시장"] },
+  { "id": "mock-3-stay-1", "festivalId": "mock-3", "category": "stay", "title": "남포동 관광호텔", "description": "시장과 국제시장 접근성이 좋은 숙박 후보", "areaLabel": "남포동", "priceLabel": "1박 80,000원대", "imageUrl": null, "tags": ["도보", "가성비"] },
+
+  { "id": "mock-4-restaurant-1", "festivalId": "mock-4", "category": "restaurant", "title": "해운대 밀면", "description": "가볍게 먹기 좋은 부산 대표 메뉴", "areaLabel": "해운대", "priceLabel": "1인 10,000원대", "imageUrl": null, "tags": ["밀면", "간편식"] },
+  { "id": "mock-4-attraction-1", "festivalId": "mock-4", "category": "attraction", "title": "동백섬 산책로", "description": "해변과 이어지는 짧은 자연 산책 코스", "areaLabel": "해운대", "priceLabel": "무료", "imageUrl": null, "tags": ["산책", "바다"] },
+  { "id": "mock-4-experience-1", "festivalId": "mock-4", "category": "experience", "title": "모래작품 관람", "description": "걷는 속도에 맞춰 감상하는 전시형 체험", "areaLabel": "해운대 해변", "priceLabel": "무료", "imageUrl": null, "tags": ["전시", "사진"] },
+  { "id": "mock-4-stay-1", "festivalId": "mock-4", "category": "stay", "title": "해운대 해변 호텔", "description": "행사장 접근성이 가장 좋은 숙소 후보", "areaLabel": "해운대", "priceLabel": "1박 130,000원대", "imageUrl": null, "tags": ["해변", "접근성"] },
+
+  { "id": "mock-5-restaurant-1", "festivalId": "mock-5", "category": "restaurant", "title": "동래파전 식당", "description": "역사 코스와 어울리는 부산 향토 음식", "areaLabel": "동래", "priceLabel": "1인 18,000원대", "imageUrl": null, "tags": ["향토음식", "전통"] },
+  { "id": "mock-5-attraction-1", "festivalId": "mock-5", "category": "attraction", "title": "동래부 동헌", "description": "축제와 함께 보기 좋은 역사 장소", "areaLabel": "동래구", "priceLabel": "무료", "imageUrl": null, "tags": ["역사", "해설"] },
+  { "id": "mock-5-experience-1", "festivalId": "mock-5", "category": "experience", "title": "전통 공연 관람", "description": "부모님이 편하게 즐길 수 있는 앉아서 보는 체험", "areaLabel": "동래읍성", "priceLabel": "무료", "imageUrl": null, "tags": ["공연", "전통"] },
+  { "id": "mock-5-stay-1", "festivalId": "mock-5", "category": "stay", "title": "온천장 호텔", "description": "축제 후 휴식과 온천을 연결하기 좋은 숙박", "areaLabel": "온천장", "priceLabel": "1박 100,000원대", "imageUrl": null, "tags": ["온천", "휴식"] },
+
+  { "id": "mock-6-restaurant-1", "festivalId": "mock-6", "category": "restaurant", "title": "센텀 한식당", "description": "영화 관람 전후 부모님과 식사하기 좋은 곳", "areaLabel": "센텀시티", "priceLabel": "1인 20,000원대", "imageUrl": null, "tags": ["한식", "실내"] },
+  { "id": "mock-6-attraction-1", "festivalId": "mock-6", "category": "attraction", "title": "수영강변 산책로", "description": "영화의전당 주변에서 짧게 걷는 코스", "areaLabel": "해운대구", "priceLabel": "무료", "imageUrl": null, "tags": ["강변", "산책"] },
+  { "id": "mock-6-experience-1", "festivalId": "mock-6", "category": "experience", "title": "영화 상영 관람", "description": "가족 취향에 맞는 상영작을 고르는 문화 체험", "areaLabel": "영화의전당", "priceLabel": "상영작별 예매", "imageUrl": null, "tags": ["영화", "문화"] },
+  { "id": "mock-6-stay-1", "festivalId": "mock-6", "category": "stay", "title": "센텀 호텔", "description": "실내 동선과 쇼핑몰 접근성이 좋은 숙박 후보", "areaLabel": "센텀시티", "priceLabel": "1박 110,000원대", "imageUrl": null, "tags": ["실내동선", "대중교통"] }
+]

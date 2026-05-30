@@ -1,0 +1,82 @@
+{
+  "capturedAt": "2026-05-30T07:44:18.179Z",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 180,
+  "steps": [
+    {
+      "fileName": "01-home-loaded.png",
+      "label": "홈 로드와 실시간 데이터",
+      "timestampSec": 7.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/01-home-loaded.png"
+    },
+    {
+      "fileName": "02-search-bada.png",
+      "label": "바다 검색 결과",
+      "timestampSec": 22.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/02-search-bada.png"
+    },
+    {
+      "fileName": "03-search-haeundae.png",
+      "label": "해운대 후보 비교",
+      "timestampSec": 37.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/03-search-haeundae.png"
+    },
+    {
+      "fileName": "04-card-preview.png",
+      "label": "카드 선택과 미리보기",
+      "timestampSec": 52.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/04-card-preview.png"
+    },
+    {
+      "fileName": "05-detail-summary.png",
+      "label": "상세 핵심 정보",
+      "timestampSec": 67.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/05-detail-summary.png"
+    },
+    {
+      "fileName": "06-detail-restaurant.png",
+      "label": "맛집 탭",
+      "timestampSec": 82.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/06-detail-restaurant.png"
+    },
+    {
+      "fileName": "07-detail-attraction.png",
+      "label": "관광지 탭",
+      "timestampSec": 97.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/07-detail-attraction.png"
+    },
+    {
+      "fileName": "08-detail-experience.png",
+      "label": "체험 탭",
+      "timestampSec": 112.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/08-detail-experience.png"
+    },
+    {
+      "fileName": "09-detail-stay.png",
+      "label": "숙소 탭",
+      "timestampSec": 127.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/09-detail-stay.png"
+    },
+    {
+      "fileName": "10-search-history.png",
+      "label": "역사 검색 결과",
+      "timestampSec": 142.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/10-search-history.png"
+    },
+    {
+      "fileName": "11-second-detail.png",
+      "label": "다른 축제 상세",
+      "timestampSec": 157.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/11-second-detail.png"
+    },
+    {
+      "fileName": "12-closing-list.png",
+      "label": "조회 흐름 마무리",
+      "timestampSec": 172.5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/final-scenario/12-closing-list.png"
+    }
+  ]
+}

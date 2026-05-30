@@ -1,0 +1,6 @@
+secret.txt
+.env
+.playwright-mcp/
+node_modules/
+.cache/
+workspaces/04-video-demo/out/

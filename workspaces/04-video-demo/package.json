@@ -1,0 +1,41 @@
+{
+  "name": "k-parent-beat-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compositions": "remotion compositions src/index.ts",
+    "capture:scenario": "node scripts/capture-app-scenario.mjs",
+    "capture:final": "node scripts/capture-final-scenario.mjs",
+    "tts": "uv run --with supertonic --with soundfile python scripts/generate-supertone-narration.py",
+    "tts:scenario": "uv run --with supertonic --with soundfile python scripts/generate-scenario-narration.py",
+    "tts:final": "uv run --with supertonic --with soundfile python scripts/generate-final-scenario-narration.py",
+    "prepare:scenario": "pnpm capture:scenario & pnpm tts:scenario & wait",
+    "prepare:final": "pnpm capture:final & pnpm tts:final & wait",
+    "still": "remotion still src/index.ts ParentTravelBeatDemo out/preview.png --frame=120 --scale=0.5",
+    "still:10s": "remotion still src/index.ts SupertoneRemotionTenSecondDemo out/ten-second-preview.png --frame=120 --scale=0.5",
+    "render:scenario": "remotion render src/index.ts LocalhostPlaywrightScenario out/playwright-scenario-demo.mp4",
+    "render:scenario:enhanced": "remotion render src/index.ts FinalPlaywrightScenarioEnhanced out/playwright-scenario-demo_enhanced.mp4",
+    "render:final": "remotion render src/index.ts FinalPlaywrightScenario out/playwright-scenario-final-3min.mp4",
+    "render:final:enhanced": "remotion render src/index.ts FinalPlaywrightScenarioEnhanced out/playwright-scenario-demo_enhanced.mp4",
+    "compare:scenario": "node scripts/compare-scenario-frames.mjs",
+    "compare:final": "node scripts/compare-final-scenario-frames.mjs",
+    "demo:scenario": "pnpm prepare:scenario && pnpm render:scenario && pnpm compare:scenario",
+    "demo:final": "pnpm prepare:final && pnpm render:final && pnpm compare:final",
+    "render:10s": "remotion render src/index.ts SupertoneRemotionTenSecondDemo out/supertone-remotion-10s.mp4",
+    "render": "remotion render src/index.ts ParentTravelBeatDemo out/parent-travel-beat-demo.mp4",
+    "test": "node tests/beat-demo.test.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.435",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.435"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "playwright": "^1.60.0",
+    "typescript": "5.9.3"
+  }
+}

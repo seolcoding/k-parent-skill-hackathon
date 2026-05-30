@@ -1,0 +1,46 @@
+{
+  "capturedAt": "2026-05-30T07:36:21.941Z",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 24,
+  "steps": [
+    {
+      "fileName": "01-home-loaded.png",
+      "label": "홈 로드와 실시간 데이터",
+      "timestampSec": 1,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/01-home-loaded.png"
+    },
+    {
+      "fileName": "02-search-bada.png",
+      "label": "바다 검색 결과",
+      "timestampSec": 5,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/02-search-bada.png"
+    },
+    {
+      "fileName": "03-card-preview.png",
+      "label": "카드 선택과 상세 링크",
+      "timestampSec": 9,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/03-card-preview.png"
+    },
+    {
+      "fileName": "04-detail-summary.png",
+      "label": "상세 정보 화면",
+      "timestampSec": 13,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/04-detail-summary.png"
+    },
+    {
+      "fileName": "05-detail-attraction.png",
+      "label": "관광지 탭",
+      "timestampSec": 17,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/05-detail-attraction.png"
+    },
+    {
+      "fileName": "06-detail-stay.png",
+      "label": "숙소 탭",
+      "timestampSec": 21,
+      "path": "/Users/sdh/k-parent-skill-hackathon/workspaces/04-video-demo/public/scenario/06-detail-stay.png"
+    }
+  ]
+}

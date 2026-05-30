@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>여행지 상세 | 가족여행 길잡이</title>
+    <link rel="stylesheet" href="./detail.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../02-home-page/index.html">
+        <span class="brand-mark">家</span>
+        <span>
+          <strong>가족여행 길잡이</strong>
+          <small>상세 정보와 주변 후보</small>
+        </span>
+      </a>
+      <span id="source-badge" class="source-badge">데이터 로딩중</span>
+    </header>
+
+    <main>
+      <section id="festival-hero" class="festival-hero"></section>
+      <section id="festival-summary" class="festival-summary"></section>
+
+      <section class="related-section">
+        <div class="section-title">
+          <p class="eyebrow">함께 보면 좋은 정보</p>
+          <h2>맛집·관광지·체험·숙소</h2>
+        </div>
+        <div id="related-tabs" class="related-tabs" role="tablist"></div>
+        <div id="related-list" class="related-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./detail.js"></script>
+  </body>
+</html>
+

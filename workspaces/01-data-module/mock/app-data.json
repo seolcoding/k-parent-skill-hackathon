@@ -1,0 +1,482 @@
+{
+  "source": "mock",
+  "fetchedAt": "2026-05-30T06:22:32.036Z",
+  "festivals": [
+    {
+      "id": "mock-1",
+      "title": "부산바다축제",
+      "subtitle": "해변 공연과 체험을 한 번에 즐기는 대표 여름 축제",
+      "district": "수영구",
+      "place": "광안리 해수욕장",
+      "mainPlace": "광안리, 해운대, 다대포 일대",
+      "address": "부산광역시 수영구 광안해변로 219",
+      "contactTel": "051-000-0001",
+      "homepageUrl": "https://www.visitbusan.net",
+      "trafficInfo": "도시철도 2호선 광안역 하차 후 도보 이동",
+      "usageDay": "매년 7월~8월",
+      "usageTime": "행사별 상이",
+      "usageAmount": "무료 또는 일부 유료",
+      "description": "부산의 여러 해수욕장에서 열리는 여름 대표 축제입니다. 부모님과 자녀가 함께 산책, 공연, 야간 바다 풍경을 즐기기 좋습니다.",
+      "accessibility": "해변 산책로, 인근 공영주차장, 안내 부스",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_busan_sea.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_busan_sea_thumb.jpg",
+      "location": {
+        "lat": 35.151604,
+        "lng": 129.11713
+      }
+    },
+    {
+      "id": "mock-2",
+      "title": "부산불꽃축제",
+      "subtitle": "부산 밤바다와 불꽃을 함께 보는 대표 행사",
+      "district": "수영구",
+      "place": "광안리 해수욕장",
+      "mainPlace": "광안리 해수욕장 일원",
+      "address": "부산광역시 수영구 광안해변로",
+      "contactTel": "051-000-0002",
+      "homepageUrl": "https://www.visitbusan.net",
+      "trafficInfo": "행사 당일 교통 통제 가능, 대중교통 권장",
+      "usageDay": "매년 가을",
+      "usageTime": "야간 행사",
+      "usageAmount": "무료 관람 구역 및 유료 좌석",
+      "description": "광안대교를 배경으로 대형 불꽃을 감상하는 부산 대표 야간 축제입니다. 가족 단위 관람객을 위한 주변 식사와 산책 코스 연결이 중요합니다.",
+      "accessibility": "인파 혼잡, 사전 동선 확인 필요",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_fireworks.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_fireworks_thumb.jpg",
+      "location": {
+        "lat": 35.15317,
+        "lng": 129.118666
+      }
+    },
+    {
+      "id": "mock-3",
+      "title": "부산자갈치축제",
+      "subtitle": "먹거리, 시장 구경, 항구 풍경을 묶은 코스",
+      "district": "중구",
+      "place": "자갈치시장",
+      "mainPlace": "자갈치시장 및 남포동 일대",
+      "address": "부산광역시 중구 자갈치해안로 52",
+      "contactTel": "051-000-0003",
+      "homepageUrl": "https://www.visitbusan.net",
+      "trafficInfo": "도시철도 1호선 자갈치역 인근",
+      "usageDay": "매년 가을",
+      "usageTime": "주간 및 야간 행사",
+      "usageAmount": "무료 입장, 식음료 별도",
+      "description": "부산의 대표 수산 시장을 중심으로 열리는 축제입니다. 부모님 세대가 선호하는 먹거리와 전통 시장 분위기를 가족 여행으로 연결하기 좋습니다.",
+      "accessibility": "시장 내 엘리베이터 및 휴식 공간 확인 권장",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_jagalchi.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_jagalchi_thumb.jpg",
+      "location": {
+        "lat": 35.096742,
+        "lng": 129.030483
+      }
+    },
+    {
+      "id": "mock-4",
+      "title": "해운대모래축제",
+      "subtitle": "모래 조각 전시와 바다 산책을 함께 즐기는 축제",
+      "district": "해운대구",
+      "place": "해운대 해수욕장",
+      "mainPlace": "해운대 해수욕장 일원",
+      "address": "부산광역시 해운대구 우동",
+      "contactTel": "051-000-0004",
+      "homepageUrl": "https://www.visitbusan.net",
+      "trafficInfo": "도시철도 2호선 해운대역 하차",
+      "usageDay": "매년 봄",
+      "usageTime": "상시 관람",
+      "usageAmount": "무료",
+      "description": "해운대 해변에 조성되는 모래 작품을 감상하는 전시형 축제입니다. 오래 걷기 부담스러운 가족도 짧은 동선으로 즐기기 쉽습니다.",
+      "accessibility": "해변 보행로, 인근 카페와 화장실",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_sand.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_sand_thumb.jpg",
+      "location": {
+        "lat": 35.158698,
+        "lng": 129.160384
+      }
+    },
+    {
+      "id": "mock-5",
+      "title": "동래읍성역사축제",
+      "subtitle": "전통 공연과 역사 체험 중심의 축제",
+      "district": "동래구",
+      "place": "동래읍성 일원",
+      "mainPlace": "동래읍성, 동래부 동헌 일대",
+      "address": "부산광역시 동래구 명륜동",
+      "contactTel": "051-000-0005",
+      "homepageUrl": "https://www.visitbusan.net",
+      "trafficInfo": "도시철도 1호선 동래역 인근",
+      "usageDay": "매년 가을",
+      "usageTime": "행사별 상이",
+      "usageAmount": "무료 또는 일부 체험 유료",
+      "description": "부산의 역사와 전통 공연을 함께 체험하는 축제입니다. 조용한 일정과 해설형 콘텐츠를 선호하는 가족에게 적합합니다.",
+      "accessibility": "일부 경사 구간 있음",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_dongnae.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_dongnae_thumb.jpg",
+      "location": {
+        "lat": 35.205407,
+        "lng": 129.083795
+      }
+    },
+    {
+      "id": "mock-6",
+      "title": "부산국제영화제",
+      "subtitle": "영화 상영, 거리 분위기, 맛집 탐색을 연결하는 축제",
+      "district": "해운대구",
+      "place": "영화의전당",
+      "mainPlace": "영화의전당 및 해운대 일대",
+      "address": "부산광역시 해운대구 수영강변대로 120",
+      "contactTel": "051-000-0006",
+      "homepageUrl": "https://www.biff.kr",
+      "trafficInfo": "도시철도 2호선 센텀시티역 인근",
+      "usageDay": "매년 가을",
+      "usageTime": "상영 일정별 상이",
+      "usageAmount": "상영작별 예매",
+      "description": "부산의 대표 문화 행사입니다. 영화 관람 전후로 센텀, 해운대, 수영강 산책 코스를 연결할 수 있습니다.",
+      "accessibility": "실내 좌석, 엘리베이터, 주변 쇼핑몰 휴식 공간",
+      "imageUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_biff.jpg",
+      "thumbnailUrl": "https://www.visitbusan.net/uploadImgs/files/cntnts/mock_biff_thumb.jpg",
+      "location": {
+        "lat": 35.171012,
+        "lng": 129.127017
+      }
+    }
+  ],
+  "relatedContents": [
+    {
+      "id": "mock-1-restaurant-1",
+      "festivalId": "mock-1",
+      "category": "restaurant",
+      "title": "광안리 회센터",
+      "description": "부모님 선호도가 높은 해산물 식사 코스",
+      "areaLabel": "광안리",
+      "priceLabel": "1인 25,000원대",
+      "imageUrl": null,
+      "tags": [
+        "해산물",
+        "가족식사"
+      ]
+    },
+    {
+      "id": "mock-1-attraction-1",
+      "festivalId": "mock-1",
+      "category": "attraction",
+      "title": "광안대교 야경",
+      "description": "축제 후 짧게 걷기 좋은 야경 포인트",
+      "areaLabel": "수영구",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "야경",
+        "산책"
+      ]
+    },
+    {
+      "id": "mock-1-experience-1",
+      "festivalId": "mock-1",
+      "category": "experience",
+      "title": "해변 포토 산책",
+      "description": "이동 부담이 적은 가족 사진 코스",
+      "areaLabel": "광안리 해변",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "사진",
+        "저강도"
+      ]
+    },
+    {
+      "id": "mock-1-stay-1",
+      "festivalId": "mock-1",
+      "category": "stay",
+      "title": "광안리 오션뷰 호텔",
+      "description": "해변 접근성이 좋은 숙박 후보",
+      "areaLabel": "광안리",
+      "priceLabel": "1박 120,000원대",
+      "imageUrl": null,
+      "tags": [
+        "오션뷰",
+        "접근성"
+      ]
+    },
+    {
+      "id": "mock-2-restaurant-1",
+      "festivalId": "mock-2",
+      "category": "restaurant",
+      "title": "민락동 조개구이",
+      "description": "불꽃 관람 전후 방문하기 좋은 식사 후보",
+      "areaLabel": "민락동",
+      "priceLabel": "1인 30,000원대",
+      "imageUrl": null,
+      "tags": [
+        "조개구이",
+        "저녁"
+      ]
+    },
+    {
+      "id": "mock-2-attraction-1",
+      "festivalId": "mock-2",
+      "category": "attraction",
+      "title": "민락수변공원",
+      "description": "관람 전 대기와 산책을 겸할 수 있는 장소",
+      "areaLabel": "수영구",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "공원",
+        "야경"
+      ]
+    },
+    {
+      "id": "mock-2-experience-1",
+      "festivalId": "mock-2",
+      "category": "experience",
+      "title": "불꽃 관람 자리 잡기",
+      "description": "부모님 동선을 고려한 이른 도착형 일정",
+      "areaLabel": "광안리",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "관람",
+        "동선"
+      ]
+    },
+    {
+      "id": "mock-2-stay-1",
+      "festivalId": "mock-2",
+      "category": "stay",
+      "title": "수영역 인근 비즈니스 호텔",
+      "description": "행사장 혼잡을 피해 이동하기 쉬운 숙소",
+      "areaLabel": "수영역",
+      "priceLabel": "1박 90,000원대",
+      "imageUrl": null,
+      "tags": [
+        "대중교통",
+        "실속"
+      ]
+    },
+    {
+      "id": "mock-3-restaurant-1",
+      "festivalId": "mock-3",
+      "category": "restaurant",
+      "title": "자갈치 생선구이 골목",
+      "description": "부모님 입맛에 맞는 든든한 점심 코스",
+      "areaLabel": "자갈치",
+      "priceLabel": "1인 15,000원대",
+      "imageUrl": null,
+      "tags": [
+        "생선구이",
+        "시장"
+      ]
+    },
+    {
+      "id": "mock-3-attraction-1",
+      "festivalId": "mock-3",
+      "category": "attraction",
+      "title": "영도대교",
+      "description": "시장 구경 후 짧게 둘러보기 좋은 항구 풍경",
+      "areaLabel": "중구",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "항구",
+        "산책"
+      ]
+    },
+    {
+      "id": "mock-3-experience-1",
+      "festivalId": "mock-3",
+      "category": "experience",
+      "title": "시장 먹거리 투어",
+      "description": "소량씩 나눠 먹으며 이동하는 가족형 체험",
+      "areaLabel": "남포동",
+      "priceLabel": "개별 결제",
+      "imageUrl": null,
+      "tags": [
+        "먹거리",
+        "전통시장"
+      ]
+    },
+    {
+      "id": "mock-3-stay-1",
+      "festivalId": "mock-3",
+      "category": "stay",
+      "title": "남포동 관광호텔",
+      "description": "시장과 국제시장 접근성이 좋은 숙박 후보",
+      "areaLabel": "남포동",
+      "priceLabel": "1박 80,000원대",
+      "imageUrl": null,
+      "tags": [
+        "도보",
+        "가성비"
+      ]
+    },
+    {
+      "id": "mock-4-restaurant-1",
+      "festivalId": "mock-4",
+      "category": "restaurant",
+      "title": "해운대 밀면",
+      "description": "가볍게 먹기 좋은 부산 대표 메뉴",
+      "areaLabel": "해운대",
+      "priceLabel": "1인 10,000원대",
+      "imageUrl": null,
+      "tags": [
+        "밀면",
+        "간편식"
+      ]
+    },
+    {
+      "id": "mock-4-attraction-1",
+      "festivalId": "mock-4",
+      "category": "attraction",
+      "title": "동백섬 산책로",
+      "description": "해변과 이어지는 짧은 자연 산책 코스",
+      "areaLabel": "해운대",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "산책",
+        "바다"
+      ]
+    },
+    {
+      "id": "mock-4-experience-1",
+      "festivalId": "mock-4",
+      "category": "experience",
+      "title": "모래작품 관람",
+      "description": "걷는 속도에 맞춰 감상하는 전시형 체험",
+      "areaLabel": "해운대 해변",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "전시",
+        "사진"
+      ]
+    },
+    {
+      "id": "mock-4-stay-1",
+      "festivalId": "mock-4",
+      "category": "stay",
+      "title": "해운대 해변 호텔",
+      "description": "행사장 접근성이 가장 좋은 숙소 후보",
+      "areaLabel": "해운대",
+      "priceLabel": "1박 130,000원대",
+      "imageUrl": null,
+      "tags": [
+        "해변",
+        "접근성"
+      ]
+    },
+    {
+      "id": "mock-5-restaurant-1",
+      "festivalId": "mock-5",
+      "category": "restaurant",
+      "title": "동래파전 식당",
+      "description": "역사 코스와 어울리는 부산 향토 음식",
+      "areaLabel": "동래",
+      "priceLabel": "1인 18,000원대",
+      "imageUrl": null,
+      "tags": [
+        "향토음식",
+        "전통"
+      ]
+    },
+    {
+      "id": "mock-5-attraction-1",
+      "festivalId": "mock-5",
+      "category": "attraction",
+      "title": "동래부 동헌",
+      "description": "축제와 함께 보기 좋은 역사 장소",
+      "areaLabel": "동래구",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "역사",
+        "해설"
+      ]
+    },
+    {
+      "id": "mock-5-experience-1",
+      "festivalId": "mock-5",
+      "category": "experience",
+      "title": "전통 공연 관람",
+      "description": "부모님이 편하게 즐길 수 있는 앉아서 보는 체험",
+      "areaLabel": "동래읍성",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "공연",
+        "전통"
+      ]
+    },
+    {
+      "id": "mock-5-stay-1",
+      "festivalId": "mock-5",
+      "category": "stay",
+      "title": "온천장 호텔",
+      "description": "축제 후 휴식과 온천을 연결하기 좋은 숙박",
+      "areaLabel": "온천장",
+      "priceLabel": "1박 100,000원대",
+      "imageUrl": null,
+      "tags": [
+        "온천",
+        "휴식"
+      ]
+    },
+    {
+      "id": "mock-6-restaurant-1",
+      "festivalId": "mock-6",
+      "category": "restaurant",
+      "title": "센텀 한식당",
+      "description": "영화 관람 전후 부모님과 식사하기 좋은 곳",
+      "areaLabel": "센텀시티",
+      "priceLabel": "1인 20,000원대",
+      "imageUrl": null,
+      "tags": [
+        "한식",
+        "실내"
+      ]
+    },
+    {
+      "id": "mock-6-attraction-1",
+      "festivalId": "mock-6",
+      "category": "attraction",
+      "title": "수영강변 산책로",
+      "description": "영화의전당 주변에서 짧게 걷는 코스",
+      "areaLabel": "해운대구",
+      "priceLabel": "무료",
+      "imageUrl": null,
+      "tags": [
+        "강변",
+        "산책"
+      ]
+    },
+    {
+      "id": "mock-6-experience-1",
+      "festivalId": "mock-6",
+      "category": "experience",
+      "title": "영화 상영 관람",
+      "description": "가족 취향에 맞는 상영작을 고르는 문화 체험",
+      "areaLabel": "영화의전당",
+      "priceLabel": "상영작별 예매",
+      "imageUrl": null,
+      "tags": [
+        "영화",
+        "문화"
+      ]
+    },
+    {
+      "id": "mock-6-stay-1",
+      "festivalId": "mock-6",
+      "category": "stay",
+      "title": "센텀 호텔",
+      "description": "실내 동선과 쇼핑몰 접근성이 좋은 숙박 후보",
+      "areaLabel": "센텀시티",
+      "priceLabel": "1박 110,000원대",
+      "imageUrl": null,
+      "tags": [
+        "실내동선",
+        "대중교통"
+      ]
+    }
+  ]
+}

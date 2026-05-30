@@ -1,0 +1,277 @@
+import React, { useState } from "react";
+import {
+  Search,
+  MapPin,
+  HeartHandshake,
+  Utensils,
+  Landmark,
+  Sparkles,
+  Home,
+  ArrowRight,
+  X,
+} from "lucide-react";
+
+const destinations = [
+  {
+    id: "jeju",
+    name: "제주도",
+    desc: "자연·맛집·체험이 모두 있는 가족 인기 여행지",
+    tag: "가족 인기",
+    image: "https://images.unsplash.com/photo-1542654071-7ded22488685?auto=format&fit=crop&w=1200&q=80",
+    keywords: ["자연", "맛집", "체험"],
+    bestFor: "부모님과 여유롭게 쉬는 여행",
+    href: "/detail?place=jeju",
+  },
+  {
+    id: "gangneung",
+    name: "강릉",
+    desc: "바다 산책과 카페거리 중심의 편안한 힐링 코스",
+    tag: "바다 여행",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    keywords: ["바다", "카페", "산책"],
+    bestFor: "짧게 다녀오는 주말 가족 여행",
+    href: "/detail?place=gangneung",
+  },
+  {
+    id: "gyeongju",
+    name: "경주",
+    desc: "역사·문화·산책을 함께 즐기는 부모님 추천 코스",
+    tag: "역사 여행",
+    image: "https://images.unsplash.com/photo-1584003564911-a7a321c84e1c?auto=format&fit=crop&w=1200&q=80",
+    keywords: ["역사", "문화", "산책"],
+    bestFor: "볼거리와 걷기 좋은 코스를 원하는 여행",
+    href: "/detail?place=gyeongju",
+  },
+  {
+    id: "busan",
+    name: "부산",
+    desc: "먹거리, 바다, 시장 구경까지 가능한 도시형 여행지",
+    tag: "도시 여행",
+    image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1200&q=80",
+    keywords: ["먹거리", "바다", "시장"],
+    bestFor: "먹거리와 볼거리를 한 번에 즐기는 여행",
+    href: "/detail?place=busan",
+  },
+  {
+    id: "ulsan",
+    name: "울산",
+    desc: "부산 근교에서 자연, 바다, 대왕암 산책을 즐기기 좋은 여행지",
+    tag: "부산 근교",
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    keywords: ["부산근교", "바다", "산책"],
+    bestFor: "부산 여행과 함께 묶기 좋은 근교 코스",
+    href: "/detail?place=ulsan",
+  },
+];
+
+const ontologyItems = [
+  {
+    icon: Utensils,
+    title: "맛집",
+    desc: "한식·해산물·지역 음식",
+    example: "흑돼지, 해물탕, 로컬 식당",
+  },
+  {
+    icon: Landmark,
+    title: "관광지",
+    desc: "걷기 편한 대표 명소",
+    example: "성산일출봉, 우도, 해변 산책",
+  },
+  {
+    icon: Sparkles,
+    title: "체험",
+    desc: "가족이 함께하는 활동",
+    example: "감귤따기, 승마, 공방 체험",
+  },
+  {
+    icon: Home,
+    title: "숙소",
+    desc: "동선이 좋은 숙박 후보",
+    example: "펜션, 리조트, 가족 호텔",
+  },
+];
+
+export default function FamilyTravelMainPage() {
+  const [search, setSearch] = useState("");
+  const [selectedDestination, setSelectedDestination] = useState(null);
+
+  const filteredDestinations = destinations.filter((destination) => {
+    const target = `${destination.name} ${destination.desc} ${destination.keywords.join(" ")}`;
+    return target.toLowerCase().includes(search.toLowerCase());
+  });
+
+  return (
+    <main className="min-h-screen bg-slate-50 text-slate-900">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+          <a href="/" className="flex items-center gap-3">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-700 text-white shadow-sm">
+              <HeartHandshake size={23} />
+            </div>
+            <div>
+              <p className="text-xl font-extrabold tracking-tight">가족여행 길잡이</p>
+              <p className="text-xs font-medium text-slate-500">장소부터 쉽게 고르는 여행 서비스</p>
+            </div>
+          </a>
+        </div>
+      </header>
+
+      <section className="mx-auto max-w-7xl px-5 py-8 md:py-10">
+        <div className="mb-7 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="text-sm font-extrabold text-sky-700">먼저 장소를 선택하세요</p>
+            <h1 className="mt-2 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
+              어디로 떠날까요?
+            </h1>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
+              가족이 가기 좋은 여행지를 크게 보여주고, 장소를 누르면 관련 정보를 작은 미리보기로 확인할 수 있습니다.
+            </p>
+          </div>
+
+          <label className="relative block w-full md:w-96">
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" size={19} />
+            <input
+              value={search}
+              onChange={(event) => setSearch(event.target.value)}
+              placeholder="부산, 울산, 바다 검색"
+              className="w-full rounded-2xl border border-slate-200 bg-white py-4 pl-12 pr-4 text-base outline-none shadow-sm transition focus:border-sky-500 focus:ring-4 focus:ring-sky-100"
+            />
+          </label>
+        </div>
+
+        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          {filteredDestinations.map((destination, index) => (
+            <button
+              key={destination.id}
+              type="button"
+              onClick={() => setSelectedDestination(destination)}
+              className={`group relative overflow-hidden rounded-[2rem] text-left shadow-lg shadow-slate-200 transition hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-300 ${
+                index === 0 ? "md:col-span-2 xl:col-span-2" : ""
+              }`}
+            >
+              <img
+                src={destination.image}
+                alt={`${destination.name} 여행지 이미지`}
+                className={`w-full object-cover transition duration-500 group-hover:scale-105 ${
+                  index === 0 ? "h-[28rem]" : "h-[28rem] md:h-[13.5rem] xl:h-[28rem]"
+                }`}
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+
+              <div className="absolute inset-x-0 bottom-0 p-6 text-white">
+                <span className="inline-flex rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-sky-700 backdrop-blur">
+                  {destination.tag}
+                </span>
+                <h2 className={`${index === 0 ? "text-5xl" : "text-4xl"} mt-4 font-extrabold tracking-tight`}>
+                  {destination.name}
+                </h2>
+                <p className="mt-3 max-w-md text-sm leading-6 text-white/85">{destination.desc}</p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {destination.keywords.map((keyword) => (
+                    <span key={keyword} className="rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-white ring-1 ring-white/20">
+                      #{keyword}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 pb-14">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm md:p-7">
+          <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-sm font-extrabold text-sky-700">장소를 고른 다음</p>
+              <h2 className="mt-1 text-2xl font-extrabold tracking-tight md:text-3xl">
+                맛집·관광지·체험·숙소로 이어집니다
+              </h2>
+            </div>
+            <p className="text-sm text-slate-500">장소 상세 페이지에서 연결되는 정보</p>
+          </div>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {ontologyItems.map((item) => {
+              const Icon = item.icon;
+              return (
+                <div key={item.title} className="rounded-3xl bg-slate-50 p-5 ring-1 ring-slate-200">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-100 text-sky-700">
+                    <Icon size={23} />
+                  </div>
+                  <h3 className="mt-4 text-xl font-extrabold">{item.title}</h3>
+                  <p className="mt-1 text-sm font-semibold text-slate-600">{item.desc}</p>
+                  <p className="mt-2 text-xs leading-5 text-slate-500">예시: {item.example}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {selectedDestination && (
+        <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/50 p-4 backdrop-blur-sm md:items-center">
+          <section className="w-full max-w-3xl overflow-hidden rounded-[2rem] bg-white shadow-2xl">
+            <div className="relative h-72">
+              <img
+                src={selectedDestination.image}
+                alt={`${selectedDestination.name} 미리보기 이미지`}
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
+              <button
+                type="button"
+                onClick={() => setSelectedDestination(null)}
+                className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-slate-800 backdrop-blur transition hover:bg-white"
+                aria-label="닫기"
+              >
+                <X size={22} />
+              </button>
+              <div className="absolute bottom-5 left-5 text-white">
+                <span className="rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-sky-700">
+                  {selectedDestination.tag}
+                </span>
+                <h2 className="mt-3 text-5xl font-extrabold tracking-tight">{selectedDestination.name}</h2>
+              </div>
+            </div>
+
+            <div className="p-6 md:p-7">
+              <div className="flex items-start gap-3 rounded-3xl bg-slate-50 p-4">
+                <MapPin className="mt-0.5 shrink-0 text-sky-700" size={22} />
+                <div>
+                  <p className="font-extrabold">{selectedDestination.bestFor}</p>
+                  <p className="mt-1 text-sm leading-6 text-slate-600">{selectedDestination.desc}</p>
+                </div>
+              </div>
+
+              <div className="mt-5 grid gap-3 sm:grid-cols-4">
+                {ontologyItems.map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <a
+                      key={item.title}
+                      href={`/explore?place=${selectedDestination.id}&type=${item.title}`}
+                      className="rounded-2xl border border-slate-200 p-4 transition hover:border-sky-200 hover:bg-sky-50"
+                    >
+                      <Icon size={21} className="text-sky-700" />
+                      <p className="mt-2 text-sm font-extrabold">{item.title}</p>
+                    </a>
+                  );
+                })}
+              </div>
+
+              <a
+                href={selectedDestination.href}
+                className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-sky-700 px-5 py-4 text-base font-extrabold text-white transition hover:bg-sky-800"
+              >
+                {selectedDestination.name} 상세 페이지 보기
+                <ArrowRight size={18} />
+              </a>
+            </div>
+          </section>
+        </div>
+      )}
+    </main>
+  );
+}
